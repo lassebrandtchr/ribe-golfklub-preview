@@ -1,0 +1,3 @@
+# Preview af ny hjemmeside. Må ikke indekseres.
+User-agent: *
+Disallow: /

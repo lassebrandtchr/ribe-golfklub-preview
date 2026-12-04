@@ -1,0 +1,38 @@
+# Ribe Golf Klub
+
+> Golfklub ca. 8 km sydøst for Ribe i Sydvestjylland, Danmark. 18-hullersbane (par 71, 5.720 m fra tee 57) i let kuperet terræn med skov, søer, kløfter og vandløb, en 6-hullers Pay & Play-bane og træningsanlæg. Gæster er velkomne uden handicapkrav på 18-hullersbanen.
+
+- Adresse: Snepsgaardevej 14, 6760 Ribe, Danmark
+- Telefon: +45 75 44 14 54 · Mail: info@ribegolfklub.dk
+- Stiftet: 1979
+- Greenfee 2025: 400 kr. (55 €) for 18 huller. Tider bookes i Golfbox.
+- Nye golfspillere: begynderhold med gratis prøvemedlemskab. Holddatoerne for 2027 er forventede og bekræftes af klubben.
+- Sprog: dansk (hele siden), engelsk og tysk (gæstesider)
+
+## Spil golf
+- [Greenfee og priser](https://lassebrandtchr.github.io/ribe-golfklub-preview/priser/)
+- [18-hullersbanen](https://lassebrandtchr.github.io/ribe-golfklub-preview/banen/): par, længder, course rating og slope
+- [Hul for hul](https://lassebrandtchr.github.io/ribe-golfklub-preview/banen/hul-for-hul/): alle 18 huller med par, handicapindeks og længder
+- [Pay & Play-banen](https://lassebrandtchr.github.io/ribe-golfklub-preview/pay-and-play/): 6 huller for nye spillere
+- [Besøg os](https://lassebrandtchr.github.io/ribe-golfklub-preview/besoeg-os/): klubhus, parkering, overnatning
+- [Firma- og gruppegolf](https://lassebrandtchr.github.io/ribe-golfklub-preview/golfarrangementer/)
+
+## Kom i gang
+- [Kom i gang med golf](https://lassebrandtchr.github.io/ribe-golfklub-preview/kom-i-gang/): begynderhold, prøvemedlemskab, kontingent
+- [Træning og faciliteter](https://lassebrandtchr.github.io/ribe-golfklub-preview/traening/)
+- [Juniorer](https://lassebrandtchr.github.io/ribe-golfklub-preview/juniorer/)
+
+## Klubben
+- [Om klubben](https://lassebrandtchr.github.io/ribe-golfklub-preview/klubben/)
+- [Turneringer](https://lassebrandtchr.github.io/ribe-golfklub-preview/turneringer/)
+- [Sponsorer](https://lassebrandtchr.github.io/ribe-golfklub-preview/sponsorer/)
+- [Kontakt og åbningstider](https://lassebrandtchr.github.io/ribe-golfklub-preview/kontakt/)
+
+## English and Deutsch
+- [Ribe Golf Klub in English](https://lassebrandtchr.github.io/ribe-golfklub-preview/en/): green fees, course, visit, contact
+- [Ribe Golf Klub auf Deutsch](https://lassebrandtchr.github.io/ribe-golfklub-preview/de/): Greenfee, Platz, Besuch, Kontakt
+
+## Optional
+- [Regler og baneinfo](https://lassebrandtchr.github.io/ribe-golfklub-preview/paa-banen/)
+- [Nyheder](https://lassebrandtchr.github.io/ribe-golfklub-preview/nyheder/)
+- [Sitemap](https://lassebrandtchr.github.io/ribe-golfklub-preview/sitemap.xml)

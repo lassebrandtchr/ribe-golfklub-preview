@@ -1,0 +1,69 @@
+# Sveltia CMS for Ribe Golf Klub. Klubbens redaktører retter nyheder, banestatus, begynderhold, priser og kampagnekort.
+# Ændringer gemmes som commits i repoet; hostingen bygger siden igen automatisk.
+# ÅBENT: repo-navn, gren og login for klubbens redaktører afgøres ved lancering (RAPPORT.md, "CMS-login").
+backend:
+  name: github
+  repo: lassebrandtchr/ribe-golfklub-hjemmeside
+  branch: main
+  base_url: "[KLUBBEN LEVERER: OAuth-endpoint, fx Cloudflare Worker til Sveltia]"
+locale: da
+site_url: https://www.ribegolfklub.dk
+media_folder: site/src/assets/img
+public_folder: ""
+slug: { encoding: ascii, clean_accents: true }
+
+collections:
+  - name: nyheder
+    label: Nyheder
+    label_singular: Nyhed
+    folder: site/src/content/nyheder
+    create: true
+    slug: "{{slug}}"
+    sortable_fields: [dato, titel]
+    fields:
+      - { name: titel, label: Titel, widget: string }
+      - { name: dato, label: Dato, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { name: beskrivelse, label: "Kort beskrivelse (højst 200 tegn)", widget: text, pattern: ['^[\s\S]{1,200}$', "Højst 200 tegn"] }
+      - { name: billede, label: "Billede (filnavn)", widget: string, required: false, hint: "Filnavn i billedmappen, fx golfbil.jpg" }
+      - { name: body, label: Tekst, widget: markdown }
+
+  - name: data
+    label: Indstillinger
+    files:
+      - name: banestatus
+        label: Banestatus
+        file: site/src/data/banestatus.json
+        fields:
+          - { name: note, label: Note, widget: hidden }
+          - { name: opdateret, label: Opdateret, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+          - { name: niveau, label: Niveau, widget: select, options: [{ label: Sommer, value: sommer }, { label: Vinter, value: vinter }, { label: Lukket, value: lukket }] }
+          - { name: kort, label: "Kort tekst (topbjælken)", widget: string }
+          - { name: tekst, label: Uddybning, widget: text }
+          - { name: link, label: "Link til mere (sti)", widget: string, required: false }
+
+      - name: hold
+        label: Begynderhold
+        file: site/src/data/hold.json
+        fields:
+          - { name: aar, label: År, widget: number }
+          - { name: antaget, label: "Datoerne er forventede (ikke bekræftet)", widget: boolean }
+          - { name: note, label: Note, widget: text, required: false }
+          - { name: pladser_pr_hold, label: Pladser pr. hold, widget: number }
+          - { name: ledige, label: "Ledige pladser i alt (tom = vises ikke)", widget: number, required: false }
+          - name: blokke
+            label: Forløb
+            widget: list
+            fields:
+              - { name: navn, label: Navn, widget: string }
+              - { name: uger, label: Uger, widget: string }
+              - { name: start, label: Første dag, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+              - { name: slut, label: Sidste dag, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+              - name: hold
+                label: Hold
+                widget: list
+                fields:
+                  - { name: nr, label: Nr., widget: number }
+                  - { name: tid, label: "Tid (fx 10.00–11.30)", widget: string }
+
+# Priser (priser.json) og kampagnekort (nav.json) er bevidst ikke med endnu: filerne har flere felter, end CMS'et
+# kan vise sikkert, og et CMS gemmer kun de felter, det kender. Tilføjes, når alle felter er kortlagt (RAPPORT.md).
