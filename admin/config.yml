@@ -50,6 +50,7 @@ collections:
           - { name: note, label: Note, widget: text, required: false }
           - { name: pladser_pr_hold, label: Pladser pr. hold, widget: number }
           - { name: ledige, label: "Ledige pladser i alt (tom = vises ikke)", widget: number, required: false }
+          - { name: tilmelding_url, label: "Tilmeldingslink i Golfbox (tom = knappen hedder 'Send en forespørgsel')", widget: string, required: false }
           - name: blokke
             label: Forløb
             widget: list
