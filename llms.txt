@@ -9,6 +9,33 @@
 - Nye golfspillere: begynderhold med gratis prøvemedlemskab. Holddatoerne for 2027 er forventede og bekræftes af klubben.
 - Sprog: dansk (hele siden), engelsk og tysk (gæstesider)
 
+## Fakta om klubben
+- Navn: Ribe Golf Klub, stiftet 1979
+- Beliggenhed: Snepsgaardevej 14, 6760 Ribe, ca. 8 km sydøst for Ribe (Sydvestjylland, Danmark)
+- 18-hullersbane: par 71; længde 3.600 m fra tee 36, 4.712 m fra tee 47, 5.277 m fra tee 52, 5.720 m fra tee 57
+- 6-hullers Pay & Play-bane for nye spillere og gæster
+- Kontorets åbningstider: sommer (1/4–30/9): Mandag–torsdag 9–16, Fredag 9–14; vinter (1/10–31/3): Mandag–torsdag 9–15, Fredag lukket; Uge 26–32: 9–15 (fredag 9–14)
+
+## Greenfee og priser 2025
+Priserne er 2025-priser fra klubbens nuværende side og opdateres, når klubben fastsætter nye.
+- Greenfee 18 huller – Senior fra og med 19 år: 400 kr. (55 €)
+- Greenfee 18 huller – Junior under 19 år: 200 kr. (28 €)
+- Greenfee 18 huller – Grupper på 10 og derover (pr. person): 300 kr. (41 €)
+- Gæst med medlem – Senior: 200 kr.
+- Gæst med medlem – Junior: 100 kr.
+- Pay & Play – Gæster: 120 kr.
+- Pay & Play – Gæster med RGK-medlem: 60 kr.
+- Pay & Play – Gæster under 19 år: 60 kr.
+- Pay & Play – Passive RGK-medlemmer: 0 kr.
+
+## Begynderhold 2027
+- Gratis prøvemedlemskab for nye golfspillere fra 19 år, med begynderhold og klubbens træner
+- 9 hold med 10 pladser hver; holdene træner om onsdagen i 4 uger
+- April (uge 14–17): start 2027-04-07, tider 10.00–11.30, 16.15–17.45, 18.00–19.30
+- April/maj (uge 18–21): start 2027-05-05, tider 10.00–11.30, 16.15–17.45, 18.00–19.30
+- Maj/juni (uge 22–25): start 2027-06-02, tider 10.00–11.30, 16.15–17.45, 18.00–19.30
+- Datoerne er forventede og bekræftes af klubben.
+
 ## Spil golf
 - [Greenfee og priser](https://lassebrandtchr.github.io/ribe-golfklub-preview/priser/)
 - [18-hullersbanen](https://lassebrandtchr.github.io/ribe-golfklub-preview/banen/): par, længder, course rating og slope
