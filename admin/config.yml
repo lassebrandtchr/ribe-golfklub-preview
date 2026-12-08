@@ -27,6 +27,62 @@ collections:
       - { name: billede, label: "Billede (filnavn)", widget: string, required: false, hint: "Filnavn i billedmappen, fx golfbil.jpg" }
       - { name: body, label: Tekst, widget: markdown }
 
+  # Golfguiden (/golfguiden/<filnavn>/). Feltnavnene skal matche src/content.config.ts. Veje videre ("sti") og
+  # sæsonbanneret rettes under Indstillinger → Golfguiden: veje videre.
+  - name: guider
+    label: Golfguiden
+    label_singular: Guide
+    folder: site/src/content/guider
+    create: true
+    slug: "{{slug}}"
+    sortable_fields: [dato, titel, kategori]
+    summary: "{{titel}} ({{kategori}})"
+    fields:
+      - { name: titel, label: Titel, widget: string }
+      - { name: beskrivelse, label: "Kort beskrivelse (højst 200 tegn, helst 140–160)", widget: text, pattern: ['^[\s\S]{1,200}$', "Højst 200 tegn"] }
+      - { name: dato, label: Udgivet, widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { name: opdateret, label: "Opdateret (valgfri)", widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", required: false }
+      - { name: kategori, label: Kategori, widget: select, options: ["Ny i golf", "Bliv bedre", "Golf i Ribe", "Sæson"] }
+      - { name: billede, label: "Billede (filnavn)", widget: string, hint: "Filnavn i billedmappen, fx puttinggreen.jpg. Brug ikke samme billede som en anden guide." }
+      - { name: billedtekst, label: "Billedtekst", widget: string, hint: "Beskriv hvad der er på billedet. Bruges også som alt-tekst." }
+      - { name: forfatter, label: Forfatter, widget: string, default: "Ribe Golf Klub" }
+      - { name: kortSvarSpm, label: "Kort svar: spørgsmål", widget: string }
+      - { name: kortSvar, label: "Kort svar: 2–3 sætninger", widget: text }
+      - name: sti
+        label: "Vej videre (primær knap)"
+        widget: select
+        options:
+          - { label: "Prøv golf gratis (/kom-i-gang/)", value: proev }
+          - { label: "Pay & Play (/pay-and-play/)", value: payplay }
+          - { label: "Banen i 3D", value: "3d" }
+          - { label: "Besøg os / book en runde", value: besoeg }
+          - { label: "Træning", value: traening }
+      - name: ctaInline
+        label: "Knap under Kort svar"
+        widget: object
+        fields:
+          - { name: tekst, label: "Én linje tekst", widget: string }
+          - { name: knap, label: "Knaptekst", widget: string }
+      - name: ctaMidt
+        label: "Kort midt i teksten (vises hvor <!-- cta --> står)"
+        widget: object
+        fields:
+          - { name: overskrift, label: Overskrift, widget: string }
+          - { name: tekst, label: Tekst, widget: text }
+          - { name: knap, label: Knaptekst, widget: string }
+          - { name: href, label: "Link (sti, fx /kom-i-gang/#hold)", widget: string }
+      - name: faq
+        label: "Spørgsmål og svar (mindst 3)"
+        widget: list
+        min: 3
+        fields:
+          - { name: q, label: Spørgsmål, widget: string }
+          - { name: a, label: Svar, widget: text }
+      - { name: relaterede, label: "Relaterede guider (filnavne uden .md, valgfri)", widget: list, field: { name: slug, label: Filnavn, widget: string }, required: false }
+      - { name: kilder, label: "Kilder (links, valgfri)", widget: list, field: { name: url, label: Link, widget: string }, required: false }
+      - { name: udkast, label: Udkast, widget: boolean, default: true, hint: "Udkast vises ikke på siden" }
+      - { name: body, label: Tekst, widget: markdown, modes: [raw, rich_text], hint: "Skriv linjen <!-- cta --> præcis én gang midt i teksten, der hvor kortet skal stå. Brug kode-visningen (raw), så linjen ikke forsvinder." }
+
   - name: data
     label: Indstillinger
     files:
@@ -83,6 +139,35 @@ collections:
                 fields:
                   - { name: nr, label: Nr., widget: number }
                   - { name: tid, label: "Tid (fx 10.00–11.30)", widget: string }
+
+      - name: guide-cta
+        label: "Golfguiden: veje videre og sæsonbanner"
+        file: site/src/data/guide-cta.json
+        fields:
+          - { name: note, label: Note, widget: hidden }
+          - name: stier
+            label: "Veje videre ({pris} og {aar} udfyldes fra prislisten)"
+            widget: object
+            fields:
+              - name: proev
+                label: "Prøv golf gratis"
+                widget: object
+                fields: &stifelter
+                  - { name: knap, label: Knaptekst, widget: string }
+                  - { name: href, label: "Link (sti)", widget: string }
+                  - { name: pitch, label: "Kort tekst", widget: text }
+              - { name: payplay, label: "Pay & Play", widget: object, fields: *stifelter }
+              - { name: "3d", label: "Banen i 3D", widget: object, fields: *stifelter }
+              - { name: besoeg, label: "Besøg os", widget: object, fields: *stifelter }
+              - { name: traening, label: "Træning", widget: object, fields: *stifelter }
+          - name: saesonBanner
+            label: "Sæsonbanner øverst på /golfguiden/"
+            widget: object
+            fields:
+              - { name: overskrift, label: Overskrift, widget: string }
+              - { name: tekst, label: Tekst, widget: text }
+              - { name: knap, label: Knaptekst, widget: string }
+              - { name: href, label: "Link (sti)", widget: string }
 
 # Priser (priser.json) og kampagnekort (nav.json) er bevidst ikke med endnu: filerne har flere felter, end CMS'et
 # kan vise sikkert, og et CMS gemmer kun de felter, det kender. Tilføjes, når alle felter er kortlagt (RAPPORT.md).
