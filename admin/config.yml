@@ -40,6 +40,24 @@ collections:
           - { name: kort, label: "Kort tekst (topbjælken)", widget: string }
           - { name: tekst, label: Uddybning, widget: text }
           - { name: link, label: "Link til mere (sti)", widget: string, required: false }
+          # Oversættelser til de engelske og tyske sider (Lasse 2026-12-08). "kilde" skal være den danske korttekst, oversættelsen
+          # bygger på. Ændres den danske tekst uden ny oversættelse, viser EN/DE en fast tekst pr. niveau i stedet for gammel/dansk tekst.
+          - name: en
+            label: "Engelsk oversættelse"
+            widget: object
+            required: false
+            fields:
+              - { name: kilde, label: "Dansk korttekst som oversættelsen bygger på (kopiér fra 'Kort tekst')", widget: string }
+              - { name: kort, label: "Kort tekst på engelsk", widget: string }
+              - { name: tekst, label: "Uddybning på engelsk", widget: text }
+          - name: de
+            label: "Tysk oversættelse"
+            widget: object
+            required: false
+            fields:
+              - { name: kilde, label: "Dansk korttekst som oversættelsen bygger på (kopiér fra 'Kort tekst')", widget: string }
+              - { name: kort, label: "Kort tekst på tysk", widget: string }
+              - { name: tekst, label: "Uddybning på tysk", widget: text }
 
       - name: hold
         label: Begynderhold
