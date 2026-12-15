@@ -47,6 +47,13 @@
     <loc>https://lassebrandtchr.github.io/ribe-golfklub-preview/betaling/</loc>
   </url>
   <url>
+    <loc>https://lassebrandtchr.github.io/ribe-golfklub-preview/cookies/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/en/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/de/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/cookies/"/>
+  </url>
+  <url>
     <loc>https://lassebrandtchr.github.io/ribe-golfklub-preview/de/</loc>
     <xhtml:link rel="alternate" hreflang="da" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/en/"/>
@@ -59,6 +66,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/en/visit/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/de/besuch/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/besoeg-os/"/>
+  </url>
+  <url>
+    <loc>https://lassebrandtchr.github.io/ribe-golfklub-preview/de/cookies/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/en/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/de/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/cookies/"/>
   </url>
   <url>
     <loc>https://lassebrandtchr.github.io/ribe-golfklub-preview/de/datenschutz/</loc>
@@ -136,6 +150,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/en/contact/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/de/kontakt/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://lassebrandtchr.github.io/ribe-golfklub-preview/en/cookies/</loc>
+    <xhtml:link rel="alternate" hreflang="da" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/en/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/de/cookies/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lassebrandtchr.github.io/ribe-golfklub-preview/cookies/"/>
   </url>
   <url>
     <loc>https://lassebrandtchr.github.io/ribe-golfklub-preview/en/course-rules/</loc>
